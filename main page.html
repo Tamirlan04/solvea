@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Solvea — Магазин женских шуб</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="navbar navbar-expand-md">
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="logo.png" alt="Logo" style="height:40px;margin-right:10px;">
+      <span>Solvea</span>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-end" id="navbarMenu">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="#">Каталог</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Коллекции</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Заказать</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Контакты</a></li>
+      </ul>
+      <button id="themeToggle" class="theme-toggle-btn">Change Mode</button>
+    </div>
+  </nav>
+</header>
+
+<div class="container">
+
+  <div class="header-bar">О магазине</div>
+
+  <section class="two-col">
+
+    <aside class="sidebar">
+      <h3>Разделы</h3>
+      <ul>
+        <li><a href="#">Каталог</a></li>
+        <li><a href="#">Коллекции</a></li>
+        <li><a href="#">Заказать</a></li>
+        <li><a href="#">Контакты</a></li>
+      </ul>
+    </aside>
+
+    <main class="main text-center">
+      <h3>Магазин женских шуб Solvea</h3>
+      <p>
+        <b>Solvea</b> — это бутик женских шуб премиум-класса.
+        Мы предлагаем элегантные модели из натурального и эко-меха,
+        сочетающие стиль, тепло и безупречное качество.
+        <br><br>
+        Наши коллекции созданы для женщин, ценящих комфорт,
+        эстетику и роскошь в каждой детали.
+        <br><br>
+        <b>Тепло. Стиль. Роскошь.</b>
+      </p>
+    </main>
+
+  </section>
+
+  <section class="gallery">
+    <figure class="g-item">
+      <img src="fur1.jpg" alt="Норковая шуба" class="img-fluid">
+      <figcaption class="g-caption">Норковая шуба</figcaption>
+    </figure>
+
+    <figure class="g-item">
+      <img src="fur2.jpg" alt="Эко-шуба" class="img-fluid">
+      <figcaption class="g-caption">Эко-шуба</figcaption>
+    </figure>
+
+    <figure class="g-item">
+      <img src="fur3.jpg" alt="Шуба из лисы" class="img-fluid">
+      <figcaption class="g-caption">Шуба из лисы</figcaption>
+    </figure>
+  </section>
+
+</div>
+
+<footer class="site-footer">
+  <p>© 2025 <b>Solvea</b>. All rights reserved.</p>
+  <div class="footer-links">
+    <a href="#">Privacy</a>
+    <a href="#">Terms</a>
+  </div>
+</footer>
+
+<div class="modal fade" id="imageModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content bg-dark">
+      <div class="modal-body p-0">
+        <img id="modalImage" class="img-fluid rounded">
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+<script src="theme.js"></script>
+</body>
+</html>

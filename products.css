@@ -1,0 +1,95 @@
+body {
+  background: #f7f1e7; /* ← БЕЖЕВЫЙ ФОН */
+  font-family: Arial, sans-serif;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+  color: #9aa0a6;
+  margin-bottom: 30px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 28px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.product-card {
+  background: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 32px rgba(0,0,0,0.12);
+}
+
+.product-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-caption {
+  padding: 12px 14px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* MODAL */
+.modal-content {
+  background: transparent;
+  border: none;
+}
+
+#modalVideo {
+  width: 100%;
+  max-height: 80vh;
+  border-radius: 14px;
+  background: black;
+}
+/* ===== EDITORIAL BRAND HEADER ===== */
+.brand-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin: 48px auto 28px; /* воздух сверху */
+}
+
+/* LOGO AS SIGNATURE */
+.site-logo {
+  height: 150px;          /* аккуратно, не кричит */
+  width: auto;
+  opacity: 0.85;         /* luxury-effect */
+}
+
+/* NO EFFECTS */
+.site-logo:hover {
+  transform: none;
+  opacity: 1;
+}
+
+/* CONNECT TO SECTION TITLE */
+.section-title {
+  margin-top: 4px;
+  letter-spacing: 2.5px;
+}
+@media (max-width: 600px) {
+  .site-logo {
+    height: 48px;
+  }
+
+  .brand-header {
+    margin: 32px auto 20px;
+  }
+}

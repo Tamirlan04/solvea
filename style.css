@@ -1,0 +1,140 @@
+:root {
+  --bg: #f6f1ea;
+  --panel: #ffffff;
+  --border: rgba(160,120,80,0.2);
+  --text: #3a2e24;
+  --muted: #7a6857;
+  --accent: #c8a97e;
+  --accent-2: #b08a5a;
+  --radius: 18px;
+  --shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+  padding-bottom: 80px;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #eee9e2;
+  border-bottom: 1px solid var(--border);
+}
+
+.navbar-brand span {
+  font-weight: 700;
+  color: var(--text);
+}
+
+.navbar-nav .nav-link {
+  background: rgba(200,169,126,0.15);
+  color: var(--text);
+  padding: 8px 16px;
+  border-radius: 999px;
+  margin: 6px;
+  border: 1px solid var(--border);
+}
+
+.navbar-nav .nav-link:hover {
+  background: linear-gradient(180deg, var(--accent), var(--accent-2));
+  color: white;
+}
+
+.theme-toggle-btn {
+  margin-left: 10px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: none;
+  background: linear-gradient(180deg, var(--accent), var(--accent-2));
+  color: white;
+  cursor: pointer;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 30px auto;
+}
+
+.header-bar {
+  text-align: center;
+  font-size: .85rem;
+  color: var(--muted);
+  margin-bottom: 15px;
+}
+
+.two-col {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 20px;
+}
+
+.sidebar {
+  background: white;
+  border-radius: var(--radius);
+  padding: 20px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+.sidebar ul {
+  padding-left: 18px;
+}
+
+.main {
+  background: white;
+  border-radius: var(--radius);
+  padding: 30px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.g-item {
+  background: white;
+  border-radius: 22px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  transition: transform .25s ease;
+}
+
+.g-item:hover {
+  transform: translateY(-6px);
+}
+
+.g-caption {
+  padding: 12px;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.site-footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: #eee9e2;
+  border-top: 1px solid var(--border);
+  text-align: center;
+  padding: 12px;
+  font-size: .9rem;
+}
+
+.footer-links a {
+  margin: 0 10px;
+  color: var(--accent-2);
+  text-decoration: none;
+}
